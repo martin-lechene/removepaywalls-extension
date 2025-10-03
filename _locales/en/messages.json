@@ -1,0 +1,19 @@
+{
+  "extName": { "message": "RemovePaywalls Redirect" },
+  "extDesc": { "message": "Remove paywalls from news articles using RemovePaywalls.com" },
+  "menuTitle": { "message": "Open with RemovePaywalls" },
+  "optionLanguage": { "message": "Language" },
+  "optionMode": { "message": "Mode" },
+  "optionDomains": { "message": "Supported Sites" },
+  "modeAuto": { "message": "Automatic redirect (all supported sites)" },
+  "modeManual": { "message": "Manual via context menu" },
+  "addCurrentDomain": { "message": "Add current domain to list" },
+  "bannerMessage": { "message": "Read this article without paywall" },
+  "bannerButton": { "message": "Remove Paywall" },
+  "supportedSites": { "message": "Supported Sites" },
+  "sitesDescription": { "message": "This extension works with hundreds of news sites including NYTimes, Washington Post, Wall Street Journal, Bloomberg, The Guardian, and many more." },
+  "howItWorks": { "message": "How it works" },
+  "howItWorksDesc": { "message": "RemovePaywalls uses web archives to provide free access to paywalled articles." },
+  "notWorking": { "message": "Not working?" },
+  "notWorkingDesc": { "message": "Some sites use server-side paywalls that cannot be bypassed. Try alternative archive services." }
+}

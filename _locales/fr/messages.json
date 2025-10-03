@@ -1,0 +1,19 @@
+{
+  "extName": { "message": "Redirection RemovePaywalls" },
+  "extDesc": { "message": "Supprime les paywalls des articles de presse avec RemovePaywalls.com" },
+  "menuTitle": { "message": "Ouvrir avec RemovePaywalls" },
+  "optionLanguage": { "message": "Langue" },
+  "optionMode": { "message": "Mode" },
+  "optionDomains": { "message": "Sites Supportés" },
+  "modeAuto": { "message": "Redirection automatique (tous les sites supportés)" },
+  "modeManual": { "message": "Manuel via clic droit" },
+  "addCurrentDomain": { "message": "Ajouter le domaine actuel à la liste" },
+  "bannerMessage": { "message": "Lire cet article sans paywall" },
+  "bannerButton": { "message": "Supprimer le Paywall" },
+  "supportedSites": { "message": "Sites Supportés" },
+  "sitesDescription": { "message": "Cette extension fonctionne avec des centaines de sites d'actualités incluant NYTimes, Washington Post, Wall Street Journal, Bloomberg, The Guardian, et bien d'autres." },
+  "howItWorks": { "message": "Comment ça marche" },
+  "howItWorksDesc": { "message": "RemovePaywalls utilise des archives web pour fournir un accès gratuit aux articles payants." },
+  "notWorking": { "message": "Ça ne marche pas ?" },
+  "notWorkingDesc": { "message": "Certains sites utilisent des paywalls côté serveur qui ne peuvent pas être contournés. Essayez des services d'archives alternatifs." }
+}

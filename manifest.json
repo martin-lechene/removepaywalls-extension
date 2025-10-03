@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "RemovePaywalls Redirect",
+  "version": "1.0",
+  "description": "Remove paywalls from news articles using RemovePaywalls.com",
+  "permissions": ["contextMenus", "tabs", "storage", "scripting", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["supported-domains.js", "content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "options_page": "options.html",
+  "default_locale": "en",
+  "icons": {
+    "16": "icons/icon16.svg",
+    "48": "icons/icon48.svg",
+    "128": "icons/icon128.svg"
+  }
+}

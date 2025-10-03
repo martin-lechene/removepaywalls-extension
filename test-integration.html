@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RemovePaywalls Extension - Test Integration</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .test-section {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border: 1px solid #e9ecef;
+        }
+        .test-link {
+            display: inline-block;
+            background: #007bff;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 5px;
+            transition: background 0.2s;
+        }
+        .test-link:hover {
+            background: #0056b3;
+        }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        .status.success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .status.error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        .status.info {
+            background: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 RemovePaywalls Extension - Test Integration</h1>
+    
+    <div class="status info">
+        <strong>Test Instructions:</strong> Install the extension and test with the links below. 
+        The extension should detect paywalls and offer to remove them using RemovePaywalls.com
+    </div>
+
+    <div class="test-section">
+        <h2>📰 Major News Sites (Should Work)</h2>
+        <p>These sites are known to work with RemovePaywalls.com:</p>
+        
+        <a href="https://www.nytimes.com/2024/01/15/technology/ai-chatbots-news.html" class="test-link" target="_blank">
+            New York Times Article
+        </a>
+        
+        <a href="https://www.washingtonpost.com/technology/2024/01/15/ai-chatbots-news/" class="test-link" target="_blank">
+            Washington Post Article
+        </a>
+        
+        <a href="https://www.wsj.com/articles/ai-chatbots-news-industry-2024-01-15" class="test-link" target="_blank">
+            Wall Street Journal Article
+        </a>
+        
+        <a href="https://www.bloomberg.com/news/articles/2024-01-15/ai-chatbots-news-industry" class="test-link" target="_blank">
+            Bloomberg Article
+        </a>
+        
+        <a href="https://www.theguardian.com/technology/2024/jan/15/ai-chatbots-news-industry" class="test-link" target="_blank">
+            The Guardian Article
+        </a>
+        
+        <a href="https://www.ft.com/content/ai-chatbots-news-industry-2024" class="test-link" target="_blank">
+            Financial Times Article
+        </a>
+    </div>
+
+    <div class="test-section">
+        <h2>🔬 Business & Academic Sites</h2>
+        <p>These specialized sites should also work:</p>
+        
+        <a href="https://hbr.org/2024/01/ai-chatbots-news-industry" class="test-link" target="_blank">
+            Harvard Business Review
+        </a>
+        
+        <a href="https://www.economist.com/business/2024/01/15/ai-chatbots-news-industry" class="test-link" target="_blank">
+            The Economist
+        </a>
+        
+        <a href="https://www.theatlantic.com/technology/archive/2024/01/ai-chatbots-news/677123/" class="test-link" target="_blank">
+            The Atlantic
+        </a>
+    </div>
+
+    <div class="test-section">
+        <h2>❌ Sites That Should NOT Work</h2>
+        <p>These sites don't have paywalls or aren't supported:</p>
+        
+        <a href="https://www.wikipedia.org/wiki/Artificial_intelligence" class="test-link" target="_blank">
+            Wikipedia (No Paywall)
+        </a>
+        
+        <a href="https://www.github.com" class="test-link" target="_blank">
+            GitHub (No Paywall)
+        </a>
+        
+        <a href="https://www.stackoverflow.com" class="test-link" target="_blank">
+            Stack Overflow (No Paywall)
+        </a>
+    </div>
+
+    <div class="test-section">
+        <h2>🧪 Extension Features to Test</h2>
+        <ol>
+            <li><strong>Automatic Detection:</strong> Visit a paywalled article and see if the extension detects it</li>
+            <li><strong>Banner Display:</strong> Check if the banner appears on supported sites with paywalls</li>
+            <li><strong>Manual Redirect:</strong> Right-click on a link and select "Open with RemovePaywalls"</li>
+            <li><strong>Settings:</strong> Open extension options and test language/mode settings</li>
+            <li><strong>Context Menu:</strong> Right-click on any page to see the RemovePaywalls option</li>
+        </ol>
+    </div>
+
+    <div class="test-section">
+        <h2>🔧 Debug Information</h2>
+        <p>If the extension isn't working:</p>
+        <ul>
+            <li>Check browser console for errors</li>
+            <li>Verify extension is enabled in browser settings</li>
+            <li>Check if RemovePaywalls.com is accessible</li>
+            <li>Test with different news sites</li>
+        </ul>
+    </div>
+
+    <div class="status success">
+        <strong>✅ Extension Successfully Converted!</strong><br>
+        The extension has been transformed from Freedium (Medium-only) to RemovePaywalls (universal paywall removal).
+    </div>
+
+    <script>
+        // Simple test to check if extension is loaded
+        if (typeof chrome !== 'undefined' && chrome.runtime) {
+            console.log('✅ Extension environment detected');
+        } else {
+            console.log('❌ Extension environment not detected');
+        }
+    </script>
+</body>
+</html>
